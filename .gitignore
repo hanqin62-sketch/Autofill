@@ -1,0 +1,9 @@
+.venv/
+.python/
+.uv-cache/
+__pycache__/
+/config/
+/logs/
+/form-mapping.json
+.env
+.env.*
